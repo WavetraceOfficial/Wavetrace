@@ -3,7 +3,7 @@
 
 **Identify music playing in any browser tab** using multiple recognition engines side by side, plus a built-in Audio Editor with DSP cleanup and local AI vocal/instrumental stem separation.
 
-[![Version](https://img.shields.io/badge/version-1.0.5-168af6?style=flat-square)](https://github.com/WavetraceOfficial/Wavetrace/releases/tag/Wavetracetag)
+[![Version](https://img.shields.io/badge/version-1.0.6-168af6?style=flat-square)](https://github.com/WavetraceOfficial/Wavetrace/releases/tag/Wavetracetag)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-WaveTrace-34a853?style=flat-square)](https://chromewebstore.google.com/detail/wavetrace-%E2%80%94-music-finder/jihpdpacdjjndpcfopkgcbobnnfjfgob)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-0f172a?style=flat-square)](#permissions)
 [![Platform](https://img.shields.io/badge/Companion-Windows%20x64-0078d4?style=flat-square)](https://github.com/WavetraceOfficial/Wavetrace/releases/download/Wavetracetag/WaveTrace-Companion-Setup-1.0.5.exe)
